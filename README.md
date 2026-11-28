@@ -1,84 +1,39 @@
-# AVERO — Premium Luxury Fitness & Gym Website
+Update the README.md file of my existing GitHub repository.
 
-**BUILT DIFFERENT. TRAIN DIFFERENT.**
+Repository: https://github.com/AMAN-tech-collab/gym
 
-A cinematic, dark-themed luxury fitness club frontend built with **React**, **Vite**, **Tailwind CSS**, **GSAP + ScrollTrigger**, **Motion (Framer Motion)**, and **Lucide React**. Designed as a frontend-only demonstration project ready for local preview and one-click deployment on **Vercel**.
+Project Name: AVERO – Premium Luxury Fitness & Gym Website
 
----
+Live Website URL: https://gym-three-lime.vercel.app/
 
-## Project Structure
+Developer: Aman Kumar
 
-```text
-AVERO/
-├── public/
-│   ├── images/
-│   ├── videos/
-│   └── favicon.svg
-├── src/
-│   ├── assets/
-│   │   └── images/
-│   ├── components/
-│   │   ├── Navbar.tsx
-│   │   ├── Hero.tsx
-│   │   ├── About.tsx
-│   │   ├── Programs.tsx
-│   │   ├── VideoSection.tsx
-│   │   ├── Trainers.tsx
-│   │   ├── Membership.tsx
-│   │   ├── Gallery.tsx
-│   │   ├── Testimonials.tsx
-│   │   ├── FinalCtaSection.tsx
-│   │   ├── Contact.tsx
-│   │   ├── Footer.tsx
-│   │   ├── DeveloperCredit.tsx
-│   │   ├── ProgramModal.tsx
-│   │   ├── TrainerModal.tsx
-│   │   ├── LightboxModal.tsx
-│   │   ├── MagneticButton.tsx
-│   │   ├── CustomCursor.tsx
-│   │   ├── IntroLoader.tsx
-│   │   └── SafeImage.tsx
-│   ├── data/
-│   │   └── gymData.ts
-│   ├── hooks/
-│   │   └── useActiveSection.ts
-│   ├── styles/
-│   │   └── animations.css
-│   ├── App.tsx
-│   ├── main.tsx
-│   └── index.css
-├── index.html
-├── package.json
-├── vite.config.ts
-└── README.md
-```
+Contact Email: amankumarroy548@gmail.com
 
----
+### Instructions:
 
-## Local Development
+1. Create a complete, professional, attractive GitHub README.md.
+2. Add the correct live website link prominently at the top.
+3. Add an attractive project introduction and overview.
+4. Include all major website features and functionalities.
+5. Mention the actual technologies used in the project.
+6. Add installation and setup instructions.
+7. Include project folder structure based on the actual repository.
+8. Add deployment information for Vercel.
+9. Include developer information and contact email.
+10. Add GitHub repository and live demo links.
+11. Use professional Markdown formatting, badges, emojis, and organized sections.
+12. Make the README visually attractive and recruiter-friendly.
 
-```bash
-npm install
-npm run dev
-```
+### Important:
+- Inspect the existing project files before writing the README.
+- Do not mention technologies that are not actually used.
+- Do not invent features or functionality.
+- Do not change any existing source code.
+- Do not create unnecessary files.
+- Only create or update README.md.
+- Preserve the actual project name AVERO.
 
-The development server starts on `http://localhost:3000`.
+### Final Goal:
 
-## Production Build & Vercel Deployment
-
-```bash
-npm run build
-npm run preview
-```
-
-To deploy on **Vercel**:
-1. Push this repository to GitHub, GitLab, or Bitbucket.
-2. Import the repository in [Vercel](https://vercel.com).
-3. Framework Preset: **Vite** · Build Command: `npm run build` · Output Directory: `dist`.
-
----
-
-## Developer Contact
-
-Designed & developed by **Aman Kumar**  
-Email: [amankumarroy548@gmail.com](mailto:amankumarroy548@gmail.com)
+Make the README look like a professional open-source project documentation page that clearly showcases my frontend development skills and allows recruiters to explore my live website easily.
