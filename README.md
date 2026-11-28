@@ -1,11 +1,84 @@
-<div align="center">
+# AVERO — Premium Luxury Fitness & Gym Website
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**BUILT DIFFERENT. TRAIN DIFFERENT.**
 
-  <h1>Built with AI Studio</h2>
+A cinematic, dark-themed luxury fitness club frontend built with **React**, **Vite**, **Tailwind CSS**, **GSAP + ScrollTrigger**, **Motion (Framer Motion)**, and **Lucide React**. Designed as a frontend-only demonstration project ready for local preview and one-click deployment on **Vercel**.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+---
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Project Structure
 
-</div>
+```text
+AVERO/
+├── public/
+│   ├── images/
+│   ├── videos/
+│   └── favicon.svg
+├── src/
+│   ├── assets/
+│   │   └── images/
+│   ├── components/
+│   │   ├── Navbar.tsx
+│   │   ├── Hero.tsx
+│   │   ├── About.tsx
+│   │   ├── Programs.tsx
+│   │   ├── VideoSection.tsx
+│   │   ├── Trainers.tsx
+│   │   ├── Membership.tsx
+│   │   ├── Gallery.tsx
+│   │   ├── Testimonials.tsx
+│   │   ├── FinalCtaSection.tsx
+│   │   ├── Contact.tsx
+│   │   ├── Footer.tsx
+│   │   ├── DeveloperCredit.tsx
+│   │   ├── ProgramModal.tsx
+│   │   ├── TrainerModal.tsx
+│   │   ├── LightboxModal.tsx
+│   │   ├── MagneticButton.tsx
+│   │   ├── CustomCursor.tsx
+│   │   ├── IntroLoader.tsx
+│   │   └── SafeImage.tsx
+│   ├── data/
+│   │   └── gymData.ts
+│   ├── hooks/
+│   │   └── useActiveSection.ts
+│   ├── styles/
+│   │   └── animations.css
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+├── index.html
+├── package.json
+├── vite.config.ts
+└── README.md
+```
+
+---
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+The development server starts on `http://localhost:3000`.
+
+## Production Build & Vercel Deployment
+
+```bash
+npm run build
+npm run preview
+```
+
+To deploy on **Vercel**:
+1. Push this repository to GitHub, GitLab, or Bitbucket.
+2. Import the repository in [Vercel](https://vercel.com).
+3. Framework Preset: **Vite** · Build Command: `npm run build` · Output Directory: `dist`.
+
+---
+
+## Developer Contact
+
+Designed & developed by **Aman Kumar**  
+Email: [amankumarroy548@gmail.com](mailto:amankumarroy548@gmail.com)

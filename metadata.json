@@ -1,0 +1,6 @@
+{
+  "name": "AVERO — Luxury Fitness Club",
+  "description": "Built different. Train different. A luxury private fitness club offering bespoke strength training, conditioning, elite coaching, and recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
